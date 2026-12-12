@@ -1,0 +1,4 @@
+interface:
+  display_name: "Picture2PDF"
+  short_description: "Turn photos of projected slides into one 16:9 PDF"
+  default_prompt: "Use $picture2pdf to turn the slide photos in this folder into a single 16:9 PDF."
